@@ -33,3 +33,4 @@ start().catch((error) => {
   logger.error('Failed to start server', { stack: error.stack });
   process.exit(1);
 });
+

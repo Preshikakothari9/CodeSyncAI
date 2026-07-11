@@ -7,7 +7,7 @@ let io;
 export const initializeSocketServer = (httpServer) => {
   io = new Server(httpServer, {
     cors: {
-      origin: env.clientOrigin,
+      origin: env.clientOrigins,
       methods: ['GET', 'POST']
     }
   });

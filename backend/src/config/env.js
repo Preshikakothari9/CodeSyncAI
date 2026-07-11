@@ -9,10 +9,16 @@ const intFromEnv = (key, fallback) => {
   return Number.isFinite(value) ? value : fallback;
 };
 
+const clientOrigins = (process.env.CLIENT_ORIGIN || 'http://localhost:5173')
+  .split(',')
+  .map((origin) => origin.trim())
+  .filter(Boolean);
+
 export const env = {
   nodeEnv: process.env.NODE_ENV || 'development',
   port: intFromEnv('PORT', 4000),
-  clientOrigin: process.env.CLIENT_ORIGIN || 'http://localhost:5173',
+  clientOrigin: clientOrigins[0],
+  clientOrigins,
   mongodbUri: process.env.MONGODB_URI || 'mongodb://localhost:27017/codeforge',
   dockerSocketPath:
     process.env.DOCKER_SOCKET_PATH ||

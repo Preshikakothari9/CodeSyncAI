@@ -42,7 +42,7 @@ CodeForge Runner brings together several production-style concerns in one applic
 | Database | MongoDB, Mongoose |
 | Sandbox | Docker, Dockerode |
 | Tooling | ESLint, Prettier, Docker Compose |
-| Language | JavaScript only |
+| Language | HTML, CSS, JAVASCRIPT |
 
 ## Architecture
 
@@ -312,6 +312,12 @@ On Linux/macOS, the backend defaults to:
 
 ```env
 DOCKER_SOCKET_PATH=/var/run/docker.sock
+```
+
+For deployed frontends, `CLIENT_ORIGIN` can contain multiple comma-separated origins:
+
+```env
+CLIENT_ORIGIN=https://your-app.vercel.app,https://your-preview.vercel.app
 ```
 
 ## Getting Started

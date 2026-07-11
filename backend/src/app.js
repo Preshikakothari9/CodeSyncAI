@@ -18,7 +18,7 @@ export const createApp = () => {
   );
   app.use(
     cors({
-      origin: env.clientOrigin,
+      origin: env.clientOrigins,
       credentials: true
     })
   );

@@ -24,7 +24,7 @@ export const languageCatalog = {
     extension: 'cpp',
     fileName: 'main.cpp',
     accent: '#6295cb',
-    sample: `#include <iostream>\n#include <vector>\n\nint main() {\n  std::vector<int> values = {2, 4, 8, 16};\n  for (int value : values) {\n    std::cout << "value: " << value << "\\n";\n  }\n  return 0;\n}`
+    sample: `#include <iostream>\n#include <vector>\nusing namespace std;\nint main() {\n  std::vector<int> values = {2, 4, 8, 16};\n  for (int value : values) {\n    std::cout << "value: " << value << "\\n";\n  }\n  return 0;\n}`
   },
   java: {
     id: 'java',
