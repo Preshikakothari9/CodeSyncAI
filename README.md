@@ -1,4 +1,4 @@
-# CodeForge Runner
+# CodeSyncAI(CodeForge Runner)
 
 **A secure online code execution platform prototype built with MERN, Monaco Editor, Docker, and real-time streaming.**
 
